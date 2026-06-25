@@ -1,6 +1,7 @@
 #EXTINF:-1 group-title="Bangladesh" tvg-logo="logo",Thikana tv
 https://5dd3981940faa.streamlock.net:443/thikanatv/thikanatv/playlist.m3u8
 
+
 #EXTINF:-1 group-title="Bangladesh" tvg-logo="logo",Jamuna tv
 https://owrcovcrpy.gpcdn.net/bpk-tv/1701/output/index.m3u8
 
@@ -272,6 +273,38 @@ https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF9
 
 #EXTINF:-1 group-title="Bangladesh" tvg-logo="logo",T sports
 http://mag.king-4k.cc/C1645263A1D245C/1sFTVBSVCP/756462
+
+#EXTINF:-1 group-title="Bangladesh" tvg-logo="logo",Channel 1
+https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/channel1bd.stream/tracks-v1a1/mono.m3u8
+
+#EXTINF:-1 group-title="Bangladesh" tvg-logo="logo",News 21
+http://103.190.133.68:1935/news21live/live/playlist.m3u8
+
+
+
+#EXTINF:-1 group-title="Bangladesh" tvg-logo="logo",R tv HD
+http://116.204.149.16/rtvhd/index.m3u8
+
+
+#EXTINF:-1 group-title="Bangladesh" tvg-logo="logo",SA tv
+http://116.204.149.16/satv/index.m3u8
+
+
+#EXTINF:-1 group-title="Bangladesh" tvg-logo="logo",Kids creation 
+https://flc2.technohaat.com/kidscreation_test/tracks-v1a1/mono.m3u8
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
