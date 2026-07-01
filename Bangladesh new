@@ -5,6 +5,13 @@ https://tv.beyondtaxconsultants.com/api/robi/lps/http://198.195.239.50:8095/btv/
 #EXTINF:-1 group-title="Bangladesh" tvg-logo="logo",R tv
 https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/rtv-sg.stream/tracks-v1a1/mono.m3u8
 
+#EXTINF:-1 group-title="Bangladesh" tvg-logo="logo",Atn bangla
+http://mag.king-4k.cc:80/C1645263A1D245C/1sFTVBSVCP/108790
+
+
+#EXTINF:-1 group-title="Bangladesh" tvg-logo="logo",SA tv
+http://mag.king-4k.cc:80/C1645263A1D245C/1sFTVBSVCP/108836
+
 
 #EXTINF:-1 group-title="Bangladesh" tvg-logo="logo",Akhon tv
 https://sm-monirul.top/toffee/play/ekhon_tv.m3u8
